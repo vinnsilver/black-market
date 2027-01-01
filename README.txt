@@ -31,7 +31,7 @@ Product-listing requests open a WhatsApp chat to the configured contact, with in
 3. In the Meta app dashboard, configure the callback URL as `https://YOUR-DOMAIN/webhook/whatsapp`, enter the same `WHATSAPP_VERIFY_TOKEN`, and subscribe the app to WhatsApp message webhooks. Use the currently supported Graph API version in `WHATSAPP_GRAPH_VERSION`.
 4. Send a product photo to the WhatsApp Business number with the product details in the photo caption, using these lines:
 
-	Name: Blue headphones
+	Name: Premium headphones
 	Category: Electronics
 	Price: 4200
 	Description: Wireless headphones with charging case
