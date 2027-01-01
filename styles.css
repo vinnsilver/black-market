@@ -121,6 +121,14 @@ body:before {
   padding: 0;
   background: transparent;
 }
+.product .photo {
+  width: 100%;
+  height: clamp(120px, 20vw, 220px);
+  aspect-ratio: 4 / 3;
+}
+.product .photo img {
+  display: block;
+}
 
 /* Product cards open an accessible detail dialog. */
 .product[data-product] { cursor: pointer; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
@@ -186,6 +194,13 @@ body.overlay-open { overflow: hidden; }
 .cart.glass { display: flex; flex-direction: column; width: min(460px, 100%); height: 100%; max-height: 100%; min-height: 0; overflow: hidden; padding: clamp(16px, 3vw, 28px); border-radius: 20px; }
 .carthead { flex: 0 0 auto; }
 .cartitems { min-height: 0; flex: 1 1 auto; overflow: auto; overscroll-behavior: contain; }
+.cartitems .row { display: grid; grid-template-columns: 68px minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 0; }
+.cart-photo { width: 68px; aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; border: 1px solid rgba(190,239,255,.28); border-radius: 12px; background: linear-gradient(145deg, rgba(10,76,117,.48), rgba(3,24,45,.8)); }
+.cart-photo img { width: 100%; height: 100%; object-fit: contain; object-position: center; }
+.cart-photo span { font-size: 30px; }
+.cart-product { min-width: 0; display: grid; gap: 5px; }
+.cart-product b { overflow-wrap: anywhere; }
+.cart-product small { color: #c5dce9; }
 .total, .cart > .hint { flex: 0 0 auto; }
 .checkout-form { flex: 0 0 auto; display: grid; gap: 8px; margin-top: 14px; }
 .checkout-form label { color: #e4f2fa; font-size: 13px; font-weight: 700; }
@@ -222,6 +237,10 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   #modal.backdrop { padding: 0; }
   .cart.glass { width: 100%; max-width: none; height: 100%; max-height: 100%; border-radius: 0; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); }
   .cartitems { flex: 1 1 auto; }
+  .cartitems .row { grid-template-columns: 58px minmax(0, 1fr) auto; gap: 9px; }
+  .cart-photo { width: 58px; border-radius: 10px; }
+  .cart-photo span { font-size: 26px; }
+  .product .photo { height: clamp(120px, 38vw, 180px); }
   .floating-cart { right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); }
 }
 @media (max-width: 380px) {
