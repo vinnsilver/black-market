@@ -114,4 +114,4 @@ if(sellWhatsApp&&WHATSAPP_NUMBER){const listingMessage="Hello, I would like to l
 document.getElementById("menuButton").onclick=()=>{if(navlinks.classList.contains("open")){closeTopPanel();return}navlinks.classList.add("open");history.pushState({...history.state,blackMarketMenu:true,blackMarketOverlay:""},"",location.href)};
 navlinks.addEventListener("click",event=>{if(event.target.closest("a")&&navlinks.classList.contains("open")){navlinks.classList.remove("open");history.replaceState({...history.state,blackMarketMenu:false},"",location.href)}});
 document.getElementById("year").textContent=new Date().getFullYear();render();updateCart();
-fetch("/api/products").then(r=>r.ok?r.json():[]).then(products=>{if(Array.isArray(products))submittedProducts=products.filter(p=>!/^[0-9]+$/.test(String(p.id)));render()}).catch(()=>{});
+if(!location.hostname.endsWith(".github.io"))fetch("/api/products").then(r=>r.ok?r.json():[]).then(products=>{if(Array.isArray(products))submittedProducts=products.filter(p=>!/^[0-9]+$/.test(String(p.id)));render()}).catch(()=>{});

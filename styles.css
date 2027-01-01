@@ -2,7 +2,7 @@
 
 /* Immersive cloud-sky background refresh */
 body {
-  background: #03172a url("assets/heaven-clouds.jpg") center 38% / cover fixed no-repeat;
+  background: radial-gradient(ellipse at 75% 5%, #0c4b6b, transparent 35%), radial-gradient(ellipse at 8% 48%, #0b2d4a, transparent 40%), linear-gradient(145deg, #020d18, #061e32 60%, #03111f);
   position: relative;
 }
 body:before {
