@@ -148,7 +148,6 @@ body:before {
 .detail-back:hover { color: #fff; }
 @media (max-width: 650px) { .product-detail { grid-template-columns: 1fr; gap: 12px; padding: 16px; } .detail-photo, .detail-photo img { min-height: 210px; max-height: 36vh; } .detail-photo span { font-size: 68px; } .detail-copy { padding: 8px; } }
 .banner-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
-.seller-link { color: #bceeff; text-decoration: underline; text-underline-offset: 4px; }
 .floating-cart[hidden] { display: none !important; }
 .floating-cart { position: fixed; z-index: 15; right: 24px; bottom: 24px; display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 32px); padding: 13px 18px; border: 1px solid rgba(190,239,255,.55); border-radius: 16px; color: #effaff; background: linear-gradient(135deg, rgba(14,101,145,.96), rgba(4,36,64,.97)); box-shadow: 0 12px 38px rgba(0,0,0,.45), inset 0 1px rgba(255,255,255,.18); backdrop-filter: blur(18px); cursor: pointer; }
 .floating-cart:hover { transform: translateY(-2px); box-shadow: 0 16px 42px rgba(0,0,0,.5), 0 0 24px rgba(110,220,255,.18); }

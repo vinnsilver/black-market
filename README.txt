@@ -42,6 +42,6 @@ Product-listing requests open a WhatsApp chat to the configured contact, with in
 The webhook validates Meta's request signature. Keep the server updated, store secrets only in environment variables, and back up the product JSON and image directory. A production shop should add seller review/moderation and a database before accepting untrusted public submissions.
 
 WHATSAPP ORDERS
-The storefront contact is already set to `254794855225` (Kenya international format). Product enquiry, cart-order and “List a product on WhatsApp” links use this number. For automatic incoming listings, the Meta Cloud API must be configured for this number as described above; setting the chat link by itself does not activate the webhook.
+The storefront contact is already set to `254794855225` (Kenya international format). Product enquiry and cart-order links use this number. For automatic incoming listings, the Meta Cloud API must be configured for this number as described above; setting the chat link by itself does not activate the webhook.
 
 The sample inventory and prices are placeholders. Add accurate seller, delivery, privacy and refund information before going live. This project does not process payments.
