@@ -38,7 +38,8 @@ const baseProducts=[
 {id:30,name:"Cookbook",category:"Books",price:1100,icon:"📖",image:""},
 {id:31,name:"Motorcycle",category:"Vehicles",price:145000,icon:"🏍️",image:""},
 {id:32,name:"Used car",category:"Vehicles",price:850000,icon:"🚗",image:""},
-{id:33,name:"Used car",category:"Vehicles",price:850000,icon:"🚗",image:""}];
+{id:33,name:"Used car",category:"Vehicles",price:850000,icon:"🚗",image:""},
+{id:34,name:"Head phone",category:"Electronics",price:850000,icon:"🎧",image:"assets/image/products/WhatsApp Image 2027-01-02 at 10.48.37.jpeg"}];
 const catalogMeta=[
 ["Electronics","📦","Marketplace electronic item"],["Fashion","👕","Marketplace fashion item"],["Home","🏠","Marketplace home item"],["Accessories","🛍️","Marketplace accessory"],["Beauty","✨","Marketplace beauty item"],["Sports","🏅","Marketplace sports item"],["Books","📚","Marketplace book"],["Vehicles","🚙","Marketplace vehicle"]
 ];
